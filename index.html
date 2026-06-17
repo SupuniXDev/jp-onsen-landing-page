@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>結 - Yui Onsen & Wellness Studio</title>
+<meta name="description" content="都心の喧騒を離れ、心と体を整える温泉ウェルネス体験。Yui Onsen & Wellness — a modern onsen retreat in the heart of the city." />
+
+<!-- Bootstrap 5 -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;600;700&family=EB+Garamond:ital@0;1&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ░░ STAMP INTRO ░░ -->
+<div class="stamp-overlay" id="stampOverlay">
+  <div class="stamp-mark">
+    <svg viewBox="0 0 200 200" class="stamp-svg">
+      <circle cx="100" cy="100" r="92" class="stamp-ring"/>
+      <text x="100" y="118" text-anchor="middle" class="stamp-kanji">結</text>
+    </svg>
+  </div>
+</div>
+
+<!-- ░░ NAVBAR ░░ -->
+<nav class="navbar navbar-expand-lg fixed-top site-nav" id="siteNav">
+  <div class="container">
+    <a class="navbar-brand brand-mark" href="#top">
+      <span class="brand-kanji">結</span>
+      <span class="brand-text">Yui <em>Onsen</em></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="メニューを開く">
+      <span class="toggler-bar"></span>
+      <span class="toggler-bar"></span>
+      <span class="toggler-bar"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#about">温泉について<span class="nav-en">About</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#rooms">客室<span class="nav-en">Rooms</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#ritual">儀式<span class="nav-en">Ritual</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#voices">お客様の声<span class="nav-en">Voices</span></a></li>
+        <li class="nav-item ms-lg-2">
+          <a class="btn btn-reserve" href="#reserve">予約する</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ░░ HERO ░░ -->
+<header class="hero" id="top">
+  <div class="hero-texture"></div>
+  <div class="container hero-inner">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-7">
+        <div class="vertical-label d-none d-md-flex">
+          <span>東京・奥多摩</span>
+        </div>
+        <p class="eyebrow reveal">Tokyo · Okutama Mountains</p>
+        <h1 class="hero-title reveal reveal-d1">
+          心を結う、<br/>
+          <span class="accent-ink">水の間。</span>
+        </h1>
+        <p class="hero-en reveal reveal-d2">A mountain onsen where stillness becomes the architecture.</p>
+        <p class="hero-desc reveal reveal-d3">
+          奥多摩の渓流を望む、全12室のウェルネス・リトリート。源泉かけ流しの温泉と、
+          禅の呼吸法を取り入れたボディワークで、訪れるすべての人に「間（ま）」を取り戻します。
+        </p>
+        <div class="hero-actions reveal reveal-d4">
+          <a href="#reserve" class="btn btn-primary-ink">予約を確認する</a>
+          <a href="#about" class="btn btn-outline-ink">詳しく見る</a>
+        </div>
+        <div class="hero-meta reveal reveal-d4">
+          <div class="meta-item">
+            <span class="meta-num">12</span>
+            <span class="meta-label">客室<br/><em>Rooms</em></span>
+          </div>
+          <div class="meta-divider"></div>
+          <div class="meta-item">
+            <span class="meta-num">4.9</span>
+            <span class="meta-label">評価<br/><em>Rating</em></span>
+          </div>
+          <div class="meta-divider"></div>
+          <div class="meta-item">
+            <span class="meta-num">¥38<small>k〜</small></span>
+            <span class="meta-label">一泊<br/><em>Per night</em></span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="hero-visual reveal reveal-d2">
+          <div class="visual-frame">
+            <div class="visual-ripple"></div>
+            <div class="visual-card visual-card--1"></div>
+            <div class="visual-card visual-card--2"></div>
+          </div>
+          <div class="seal-float">
+            <span>源泉<br/>かけ流し</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="下にスクロール">
+    <span class="scroll-line"></span>
+    <span>scroll</span>
+  </a>
+</header>
+
+<!-- ░░ MARQUEE ░░ -->
+<div class="marquee-band">
+  <div class="marquee-track">
+    <span>源泉かけ流し</span><span class="sep">◆</span>
+    <span>檜風呂</span><span class="sep">◆</span>
+    <span>禅の呼吸法</span><span class="sep">◆</span>
+    <span>渓流の眺め</span><span class="sep">◆</span>
+    <span>精進料理</span><span class="sep">◆</span>
+    <span>静寂の間</span><span class="sep">◆</span>
+    <span>源泉かけ流し</span><span class="sep">◆</span>
+    <span>檜風呂</span><span class="sep">◆</span>
+    <span>禅の呼吸法</span><span class="sep">◆</span>
+    <span>渓流の眺め</span><span class="sep">◆</span>
+    <span>精進料理</span><span class="sep">◆</span>
+    <span>静寂の間</span><span class="sep">◆</span>
+  </div>
+</div>
+
+<!-- ░░ ABOUT ░░ -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="row gy-5 align-items-center">
+      <div class="col-lg-5">
+        <div class="about-frame">
+          <div class="about-block about-block--ink"></div>
+          <div class="about-block about-block--moss"></div>
+          <div class="about-caption">
+            <span class="caption-jp">水と木の建築</span>
+            <span class="caption-en">Water & timber architecture</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <p class="eyebrow">About Yui</p>
+        <h2 class="section-title">三代続く宿が、<br/>現代の「間」を再定義する。</h2>
+        <p class="section-lead">Three generations of innkeeping, reimagined for a generation that has forgotten how to pause.</p>
+        <p class="body-text">
+          結は1962年、奥多摩の渓流沿いにひっそりと開業しました。創業者の想いは「都会の時間を、山の時間に変える」こと。
+          2023年のリノベーションでは、伝統的な木造建築を残しながら、現代的なミニマリズムを取り入れ、
+          全12室それぞれに異なる渓流の表情を望める特別な空間を作り上げました。
+        </p>
+        <div class="about-features row g-4 mt-2">
+          <div class="col-sm-6">
+            <div class="feature-item">
+              <span class="feature-num">壱</span>
+              <div>
+                <strong>源泉かけ流し</strong>
+                <p>Natural hot spring, drawn fresh — never recirculated.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="feature-item">
+              <span class="feature-num">弐</span>
+              <div>
+                <strong>個室温泉</strong>
+                <p>Private in-room baths facing the valley, for total quiet.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="feature-item">
+              <span class="feature-num">参</span>
+              <div>
+                <strong>禅の朝の儀式</strong>
+                <p>A guided morning breathing ritual, included with every stay.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="feature-item">
+              <span class="feature-num">四</span>
+              <div>
+                <strong>精進料理</strong>
+                <p>Seasonal shōjin cuisine, sourced from the surrounding valley.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ ROOMS ░░ -->
+<section class="rooms-section" id="rooms">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="eyebrow">Rooms & Suites</p>
+      <h2 class="section-title">渓流を間取りにする、<br/>四つの部屋。</h2>
+      <p class="section-lead mx-auto" style="max-width:560px">Four room types, each framing the valley differently.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="room-card">
+          <div class="room-visual room-visual--1">
+            <span class="room-tag">人気<br/>No.1</span>
+          </div>
+          <div class="room-body">
+            <span class="room-jp">渓 — Kei</span>
+            <span class="room-en">Streamside Room</span>
+            <p>渓流に最も近い特別室。檜の内風呂付き。</p>
+            <div class="room-price">¥38,000<small>〜 / 泊</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="room-card">
+          <div class="room-visual room-visual--2"></div>
+          <div class="room-body">
+            <span class="room-jp">杉 — Sugi</span>
+            <span class="room-en">Cedar Room</span>
+            <p>杉の香りに包まれる、和モダンな客室。</p>
+            <div class="room-price">¥32,000<small>〜 / 泊</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="room-card">
+          <div class="room-visual room-visual--3"></div>
+          <div class="room-body">
+            <span class="room-jp">霧 — Kiri</span>
+            <span class="room-en">Mist Room</span>
+            <p>山霧を望む高台の角部屋。テラス付き。</p>
+            <div class="room-price">¥35,000<small>〜 / 泊</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="room-card">
+          <div class="room-visual room-visual--4"></div>
+          <div class="room-body">
+            <span class="room-jp">静 — Sei</span>
+            <span class="room-en">Quiet Room</span>
+            <p>一人旅に最適な、静謐なコンパクトルーム。</p>
+            <div class="room-price">¥24,000<small>〜 / 泊</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ RITUAL (process) ░░ -->
+<section class="ritual-section" id="ritual">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="eyebrow eyebrow--light">A Day at Yui</p>
+      <h2 class="section-title section-title--light">一日の儀式</h2>
+    </div>
+    <div class="ritual-timeline">
+      <div class="ritual-step">
+        <span class="ritual-time">6:00</span>
+        <div class="ritual-dot"></div>
+        <div class="ritual-content">
+          <h3>朝の温泉</h3>
+          <p>Morning Bath — 朝靄の中、貸切の露天風呂でひとり静かに過ごす時間。</p>
+        </div>
+      </div>
+      <div class="ritual-step">
+        <span class="ritual-time">7:30</span>
+        <div class="ritual-dot"></div>
+        <div class="ritual-content">
+          <h3>呼吸の間</h3>
+          <p>Breathing Ritual — 庭園にて、僧侶による20分間の禅の呼吸指導。</p>
+        </div>
+      </div>
+      <div class="ritual-step">
+        <span class="ritual-time">12:30</span>
+        <div class="ritual-dot"></div>
+        <div class="ritual-content">
+          <h3>精進料理</h3>
+          <p>Shōjin Lunch — 地元の旬の野菜を中心とした、滋味深い昼食。</p>
+        </div>
+      </div>
+      <div class="ritual-step">
+        <span class="ritual-time">19:00</span>
+        <div class="ritual-dot"></div>
+        <div class="ritual-content">
+          <h3>夜の静寂</h3>
+          <p>Evening Stillness — 月明かりの下、もう一度の温泉と早めの就寝。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ TESTIMONIALS ░░ -->
+<section class="voices-section" id="voices">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="eyebrow">Guest Voices</p>
+      <h2 class="section-title">お客様の声</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="voice-card">
+          <p class="voice-quote">「東京から二時間で、こんなに静かな場所があるとは思いませんでした。呼吸の儀式が忘れられません。」</p>
+          <div class="voice-author">
+            <span class="voice-initial">M</span>
+            <div>
+              <strong>美咲さん</strong>
+              <span>会社員 · 東京</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="voice-card voice-card--accent">
+          <p class="voice-quote">「檜風呂の香りと渓流の音だけが残る時間。スタッフの方の心配りも、押し付けがましくなく心地よかったです。」</p>
+          <div class="voice-author">
+            <span class="voice-initial">K</span>
+            <div>
+              <strong>健太さん</strong>
+              <span>デザイナー · 大阪</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="voice-card">
+          <p class="voice-quote">「精進料理が本当に美味しくて、滞在中ずっと体が軽くなっていく感覚がありました。また必ず訪れます。」</p>
+          <div class="voice-author">
+            <span class="voice-initial">A</span>
+            <div>
+              <strong>あゆみさん</strong>
+              <span>フリーランス · 京都</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ RESERVE / CONTACT ░░ -->
+<section class="reserve-section" id="reserve">
+  <div class="container">
+    <div class="row gy-5">
+      <div class="col-lg-5">
+        <p class="eyebrow eyebrow--light">Reservation</p>
+        <h2 class="section-title section-title--light">ご予約・お問い合わせ</h2>
+        <p class="reserve-lead">空室状況のご確認、貸切プランのご相談など、お気軽にお問い合わせください。24時間以内にご返信いたします。</p>
+        <div class="reserve-info">
+          <div class="info-row">
+            <span class="info-icon">📍</span>
+            <span>東京都西多摩郡奥多摩町 海沢 142</span>
+          </div>
+          <div class="info-row">
+            <span class="info-icon">📞</span>
+            <span>0428-XX-XXXX</span>
+          </div>
+          <div class="info-row">
+            <span class="info-icon">✉️</span>
+            <span>reserve@yui-onsen.jp</span>
+          </div>
+          <div class="info-row">
+            <span class="info-icon">🕐</span>
+            <span>チェックイン 15:00 / チェックアウト 11:00</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <form class="reserve-form" id="reserveForm" novalidate>
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <label for="name" class="form-label">お名前 <span class="req">*</span></label>
+              <input type="text" class="form-control" id="name" placeholder="山田 太郎" required>
+              <div class="invalid-feedback">お名前をご入力ください。</div>
+            </div>
+            <div class="col-sm-6">
+              <label for="email" class="form-label">メールアドレス <span class="req">*</span></label>
+              <input type="email" class="form-control" id="email" placeholder="taro@example.com" required>
+              <div class="invalid-feedback">有効なメールアドレスをご入力ください。</div>
+            </div>
+            <div class="col-sm-6">
+              <label for="checkin" class="form-label">チェックイン希望日</label>
+              <input type="date" class="form-control" id="checkin">
+            </div>
+            <div class="col-sm-6">
+              <label for="guests" class="form-label">人数</label>
+              <select class="form-select" id="guests">
+                <option>1名</option>
+                <option selected>2名</option>
+                <option>3名</option>
+                <option>4名以上</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label for="message" class="form-label">ご要望・ご質問</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="貸切露天風呂のご利用を希望しています…"></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary-ink w-100" id="submitBtn">
+                <span class="btn-label">送信する</span>
+                <span class="btn-loading d-none">送信中…</span>
+              </button>
+              <div class="form-success d-none" id="formSuccess">
+                ご予約のお問い合わせありがとうございます。24時間以内にご担当者よりご連絡いたします。
+              </div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ FOOTER ░░ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-lg-4">
+        <a class="brand-mark brand-mark--footer" href="#top">
+          <span class="brand-kanji">結</span>
+          <span class="brand-text">Yui <em>Onsen</em></span>
+        </a>
+        <p class="footer-tagline">山と水が結う、現代の温泉宿。<br/><em>Where mountain and water meet.</em></p>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6>Explore</h6>
+        <a href="#about">About</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#ritual">Ritual</a>
+        <a href="#voices">Voices</a>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6>Stay</h6>
+        <a href="#reserve">予約する</a>
+        <a href="#reserve">Gift Cards</a>
+        <a href="#reserve">Group Booking</a>
+      </div>
+      <div class="col-lg-4">
+        <h6>Newsletter</h6>
+        <p class="footer-news-text">季節の便りをお届けします。<br/>Seasonal letters from the valley.</p>
+        <form class="footer-news-form" id="newsForm">
+          <input type="email" placeholder="your@email.com" aria-label="Email" required>
+          <button type="submit" aria-label="登録する">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Yui Onsen & Wellness Studio. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#">プライバシーポリシー</a>
+        <a href="#">利用規約</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="トップへ戻る">↑</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
